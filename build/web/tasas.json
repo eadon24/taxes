@@ -1,37 +1,37 @@
 {
-  "fecha": "18-12-2026",
-  "bcv": 940.77,
+  "fecha": "19-12-2026",
+  "bcv": 947.40,
   "tasas": [
     {
       "pais": "Perú",
       "tipo": "regular",
-      "tasa": 293,
+      "tasa": 301,
       "modo": "multiplicar",
       "bandera": "🇵🇪"
     },
     { 
       "pais": "Perú",
       "tipo": "vip1",
-      "tasa": 294.00,
+      "tasa": 302.00,
       "modo": "multiplicar",
       "bandera": "🇵🇪"
     },
     {
       "pais": "Perú",
       "tipo": "vip2",
-      "tasa": 296,
+      "tasa": 304,
       "modo": "multiplicar",
       "bandera": "🇵🇪"
     },
     {
       "pais": "Chile",
-      "tasa": 0.920,
+      "tasa": 0.940,
       "modo": "multiplicar",
       "bandera": "🇨🇱"
     },
     {
       "pais": "EE.UU.",
-      "tasa": 980,
+      "tasa": 1025,
       "modo": "multiplicar",
       "bandera": "🇺🇸"
     }
