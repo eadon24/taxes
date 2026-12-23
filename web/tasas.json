@@ -5,33 +5,33 @@
     {
       "pais": "Perú",
       "tipo": "regular",
-      "tasa": 295,
+      "tasa": 293,
       "modo": "multiplicar",
       "bandera": "🇵🇪"
     },
     { 
       "pais": "Perú",
       "tipo": "vip1",
-      "tasa": 296.00,
+      "tasa": 294.00,
       "modo": "multiplicar",
       "bandera": "🇵🇪"
     },
     {
       "pais": "Perú",
       "tipo": "vip2",
-      "tasa": 297,
+      "tasa": 295,
       "modo": "multiplicar",
       "bandera": "🇵🇪"
     },
     {
       "pais": "Chile",
-      "tasa": 0.960,
+      "tasa": 0.950,
       "modo": "multiplicar",
       "bandera": "🇨🇱"
     },
     {
       "pais": "EE.UU.",
-      "tasa": 1015,
+      "tasa": 1005,
       "modo": "multiplicar",
       "bandera": "🇺🇸"
     }
