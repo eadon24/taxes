@@ -1,6 +1,6 @@
 {
-  "fecha": "22-12-2026",
-  "bcv": 948.46,
+  "fecha": "23-12-2026",
+  "bcv": 948.96,
   "tasas": [
     {
       "pais": "Perú",
@@ -25,7 +25,7 @@
     },
     {
       "pais": "Chile",
-      "tasa": 0.940,
+      "tasa": 0.960,
       "modo": "multiplicar",
       "bandera": "🇨🇱"
     },
